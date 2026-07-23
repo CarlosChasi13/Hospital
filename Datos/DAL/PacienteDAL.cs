@@ -10,7 +10,7 @@ using Modelo.Modelos;
 
 namespace Datos.DAL
 {
-    internal class PacienteDAL
+    public class PacienteDAL
     {
         public static ListadoPaginadoMVR<PacienteMVR> LeerTodo(int cantidad, int pagina, string textoBusqueda)
         {

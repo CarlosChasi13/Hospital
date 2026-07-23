@@ -13,17 +13,17 @@ namespace Logica.BLL
     {
         public static ListadoPaginadoMVR<MedicoVMR> LeerTodo(int cantidad, int pagina, string textoBusqueda)
         {
-            MedicoDAL.LeerTodo(cantidad, pagina, textoBusqueda);
+            return MedicoDAL.LeerTodo(cantidad, pagina, textoBusqueda);
         }
 
         public static MedicoVMR LeerUno(long id)
         {
-            MedicoDAL.LeerUno(id);
+            return MedicoDAL.LeerUno(id);
         }
 
         public static long Crear(Medico item)
         {
-            MedicoDAL.Crear(item);
+            return MedicoDAL.Crear(item);
         }
 
         public static void Actualizar(MedicoVMR item)

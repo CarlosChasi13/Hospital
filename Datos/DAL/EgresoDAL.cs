@@ -9,7 +9,7 @@ using Modelo.Modelos;
 
 namespace Datos.DAL
 {
-    internal class EgresoDAL
+    public class EgresoDAL
     {
         public static ListadoPaginadoMVR<EgresoMVR> LeerTodo(int cantidad, int pagina, string textoBusqueda)
         {
