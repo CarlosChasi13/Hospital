@@ -1,0 +1,39 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Comun.ViewModels;
+using Datos.DAL;
+using Modelo.Modelos;
+
+namespace Logica.BLL
+{
+    public class MedicoBLL
+    {
+        public static ListadoPaginadoMVR<MedicoVMR> LeerTodo(int cantidad, int pagina, string textoBusqueda)
+        {
+            MedicoDAL.LeerTodo(cantidad, pagina, textoBusqueda);
+        }
+
+        public static MedicoVMR LeerUno(long id)
+        {
+            MedicoDAL.LeerUno(id);
+        }
+
+        public static long Crear(Medico item)
+        {
+            MedicoDAL.Crear(item);
+        }
+
+        public static void Actualizar(MedicoVMR item)
+        {
+            MedicoDAL.Actualizar(item);
+        }
+
+        public static void Borrar(List<long> ids)
+        {
+            MedicoDAL.Borrar(ids);
+        }
+    }
+}
