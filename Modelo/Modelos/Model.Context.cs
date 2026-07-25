@@ -26,8 +26,8 @@ namespace Modelo.Modelos
         }
     
         public virtual DbSet<Egreso> Egreso { get; set; }
-        public virtual DbSet<Ingreso> Ingreso { get; set; }
         public virtual DbSet<Medico> Medico { get; set; }
         public virtual DbSet<Paciente> Paciente { get; set; }
+        public virtual DbSet<Ingreso> Ingreso { get; set; }
     }
 }
