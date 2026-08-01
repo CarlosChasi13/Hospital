@@ -9,7 +9,7 @@ using Modelo.Modelos;
 
 namespace Logica.BLL
 {
-    internal class IngresoBLL
+    public class IngresoBLL
     {
         public static ListadoPaginadoMVR<IngresoMVR> LeerTodo(int cantidad, int pagina, string textoBusqueda)
         {

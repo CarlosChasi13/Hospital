@@ -90,6 +90,7 @@ namespace Datos.DAL
                 itemUpdate.cedula = item.cedula;
                 itemUpdate.nombre = item.nombre;
                 itemUpdate.apellidoPaterno = item.apellidoPaterno;
+                itemUpdate.apellidoMaterno = item.apellidoMaterno;
                 itemUpdate.celular = item.celular;
                 itemUpdate.correoElectronico = item.correoElectronico;
                 itemUpdate.direccion = item.direccion;
